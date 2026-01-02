@@ -1,7 +1,7 @@
 import time
 
-print("🚀 Server started successfully")
+print("🚀 Server started successfully", flush=True)
 
 while True:
-    print("⏱ Server is running...")
+    print("⏱ Server running...", flush=True)
     time.sleep(30)
